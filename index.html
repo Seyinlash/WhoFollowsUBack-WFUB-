@@ -32,7 +32,7 @@ body{background:var(--bg);font:16px/1.5 Arial,Helvetica,sans-serif}
 button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px 12px}button:hover{border-color:#777e85;background:#292d31}button.primary{background:#f0f2f3;border-color:#f0f2f3;color:#111;font-weight:600}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{border:0;border-right:1px solid var(--line);border-radius:0;padding:18px 22px;background:transparent}.stat:first-child{padding-left:0}.stat:last-child{border-right:0}.stat .icon{display:none}.stat strong{font-size:26px;letter-spacing:-.5px}.stat span{font-size:13px;margin-top:1px}
 .layout{grid-template-columns:minmax(0,1fr) 285px;gap:42px}.panel,.right .panel{border:0;border-radius:0;background:transparent;padding:0;margin-bottom:34px}.panelhead{padding-bottom:12px;margin-bottom:0;border-bottom:1px solid var(--line);align-items:flex-end}.panelhead h2{font-size:17px}.panelhead p{font-size:13px}.toolbar{justify-content:flex-end}.search{background:#1b1e21;border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:13px}
-.tablewrap{border:0;border-radius:0;overflow:auto}th{background:transparent;color:var(--muted);font-size:12px;font-weight:400}td,th{padding:13px 8px;border-bottom:1px solid #2d3135}td{font-size:14px}.username{font-weight:600}.pill{border-radius:3px;background:transparent!important;padding:2px 0;font-size:12px;font-weight:400}.pill.red{color:var(--red)}.pill.green{color:var(--green)}.pill.blue{color:var(--muted)}
+.tablewrap{border:0;border-radius:0;overflow:auto}th{background:transparent;color:var(--muted);font-size:12px;font-weight:400}td,th{padding:13px 8px;border-bottom:1px solid #2d3135}td{font-size:14px}.username{font-weight:600}.account-date{color:var(--muted);white-space:nowrap}.pill{border-radius:3px;background:transparent!important;padding:2px 0;font-size:12px;font-weight:400}.pill.red{color:var(--red)}.pill.green{color:var(--green)}.pill.blue{color:var(--muted)}.pill.unavailable{color:#d9b56d}.filter-note{margin:10px 0 0;color:var(--muted);font-size:12px}
 .pagination{font-size:12px}.pages button{border-radius:3px}.pages button.active{background:#eee;color:#111;border-color:#eee}
 .action{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;margin:0;padding:13px 0}.action:hover{background:transparent;border-color:#666}.action .actionicon{display:none}.action b{font-size:14px}.action small{font-size:12px}.steps{gap:18px}.step{grid-template-columns:1fr}.num{display:none}.step b{font-size:14px}.step p{font-size:13px}.privacy{border:0;border-left:2px solid #5d806a;border-radius:0;background:transparent;padding:0 0 0 12px}.privacy b{font-size:13px}.privacy p{font-size:12px}.right .panel:last-child{border-top:1px solid var(--line);padding-top:20px}
 #fileInput{font-size:13px!important}.footer{border-top:1px solid var(--line);font-size:12px;padding:18px 0;text-align:left}.toast{border-radius:4px;background:#25292d}.legal{margin-top:10px;max-width:760px}.legal summary{cursor:pointer;color:#aeb5bc}.legal p{margin:8px 0 0;line-height:1.6}
@@ -49,7 +49,7 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
   .stats{grid-template-columns:1fr 1fr;margin-bottom:28px}.stat{min-width:0;padding:14px 12px}.stat:first-child,.stat:nth-child(3){padding-left:0}.stat strong{font-size:23px}.stat span{font-size:12px;line-height:1.3}
   .layout{display:block}.right{display:block}.right .panel{margin-bottom:28px}
   .panelhead{display:block;padding-bottom:13px}.panelhead p{font-size:13px}.toolbar{display:grid;grid-template-columns:1fr;width:100%;margin-top:14px}.search{width:100%;min-height:44px;font-size:16px}
-  .tablewrap{overflow:visible}table{display:block;min-width:0;width:100%}thead{display:none}tbody{display:block}tr{display:block;padding:13px 0;border-bottom:1px solid #2d3135}td{display:block;width:100%;padding:2px 0;border:0;font-size:14px}td.username{padding-bottom:5px;font-size:15px;overflow-wrap:anywhere}td:nth-child(2),td:nth-child(3){display:inline;width:auto;margin-right:14px}.pill{font-size:12px}
+  .tablewrap{overflow:visible}table{display:block;min-width:0;width:100%}thead{display:none}tbody{display:block}tr{display:block;padding:13px 0;border-bottom:1px solid #2d3135}td{display:block;width:100%;padding:2px 0;border:0;font-size:14px}td.username{padding-bottom:5px;font-size:15px;overflow-wrap:anywhere}td:nth-child(3),td:nth-child(4){display:inline;width:auto;margin-right:14px}.pill{font-size:12px}
   .pagination{align-items:center;margin-top:16px}.pagination .pages{margin-left:auto}.pages button{min-width:40px;min-height:40px}
   .action{min-height:58px}.action b{font-size:15px}.action small{font-size:13px}
   #fileInput{width:100%;font-size:14px!important}#loadFiles{min-height:46px}
@@ -68,6 +68,7 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
     <button data-view="notback">♙ <span>Not Following You Back</span><span class="count" id="navNotBack"></span></button>
     <button data-view="notfollowing">♧ <span>You Don't Follow Back</span><span class="count" id="navNotFollowing"></span></button>
     <button data-view="mutual">♧ <span>Mutual Followers</span><span class="count" id="navMutual"></span></button>
+    <button data-view="unavailable">○ <span>Unavailable</span><span class="count" id="navUnavailable"></span></button>
     <button data-view="followers">♧ <span>All Followers</span></button>
     <button data-view="following">♧ <span>All Following</span></button>
   </nav>
@@ -91,7 +92,8 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
     <div class="layout">
       <section class="left">
         <div class="panel" id="mainPanel">
-          <div class="panelhead"><div><h2 id="tableTitle">Who Doesn't Follow You Back</h2><p id="tableSubtitle">Accounts you follow that aren't in your followers list.</p></div><div class="toolbar"><input class="search" id="search" type="search" placeholder="Search usernames…" aria-label="Search usernames"><select id="sort" class="search" aria-label="Sort results"><option value="az">Username A → Z</option><option value="za">Username Z → A</option></select></div></div>
+          <div class="panelhead"><div><h2 id="tableTitle">Who Doesn't Follow You Back</h2><p id="tableSubtitle">Accounts you follow that aren't in your followers list.</p></div><div class="toolbar"><input class="search" id="search" type="search" placeholder="Search usernames" aria-label="Search usernames"><select id="sort" class="search" aria-label="Sort results"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="az">Username A to Z</option><option value="za">Username Z to A</option></select><select id="timeFilter" class="search" aria-label="Filter by time"><option value="all">Any time</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option><option value="unknown">Date unavailable</option></select></div></div>
+          <p class="filter-note" id="filterNote">Dates come from the Instagram export.</p>
           <div id="tableArea"><div class="empty"><strong>No data loaded yet</strong>Import your Instagram followers and following JSON files to see your results.</div></div>
         </div>
       </section>
@@ -107,7 +109,7 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
           <div class="steps">
             <div class="step"><div class="num">1</div><div><b>Request your Instagram export</b><p>In Instagram, open Accounts Center → Your information and permissions → Export your information. Choose JSON and include Followers and Following.</p></div></div>
             <div class="step"><div class="num">2</div><div><b>Choose the JSON files</b><p>Find <code>followers_1.json</code> and <code>following.json</code> in the downloaded export folder. File names can vary.</p></div></div>
-            <div class="step"><div class="num">3</div><div><b>Compare the lists</b><p>FollowBack finds non-mutuals, mutuals, and accounts you don't follow back.</p></div></div>
+            <div class="step"><div class="num">3</div><div><b>Compare the lists</b><p>WFUB separates mutuals, non-mutuals, and unavailable-looking accounts.</p></div></div>
           </div>
           <div class="privacy"><b>✓ 100% local processing</b><p>Your files are not sent to a server. No Instagram password, cookies, or third-party connection is needed. Refreshing this page clears the imported data.</p></div>
         </div>
@@ -129,12 +131,13 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
 <script>
 (() => {
   const $ = id => document.getElementById(id);
-  const state = {followers: [], following: [], notBack: [], notFollowing: [], mutual: [], view: 'dashboard', current: [], page: 1, pageSize: 10, loaded: false};
+  const state = {followers: [], following: [], notBack: [], notFollowing: [], mutual: [], unavailable: [], view: 'dashboard', current: [], page: 1, pageSize: 10, loaded: false};
   const titles = {
     dashboard: ['Dashboard', 'A clear overview of your Instagram follow relationships.', "Who Doesn't Follow You Back", "Accounts you follow that aren't in your followers list."],
     notback: ['Not Following You Back', 'People you follow who do not appear in your followers list.', "Who Doesn't Follow You Back", "These accounts are missing from your followers list."],
     notfollowing: ["You Don't Follow Back", 'People who follow you that you are not following.', "You Don't Follow Back", "Accounts in your followers list that aren't in your following list."],
     mutual: ['Mutual Followers', 'Accounts where both lists contain the same username.', 'Mutual Followers', 'Accounts you follow who also follow you back.'],
+    unavailable: ['Unavailable Accounts', 'Accounts whose exported usernames look deleted or unavailable.', 'Unavailable Accounts', 'Kept separate so they do not inflate your not-following-back list.'],
     followers: ['All Followers', 'Every account in your imported followers list.', 'All Followers', 'Accounts included in your Instagram followers export.'],
     following: ['All Following', 'Every account in your imported following list.', 'All Following', 'Accounts included in your Instagram following export.']
   };
@@ -142,6 +145,19 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
   function toast(msg) { $('toast').textContent = msg; $('toast').classList.remove('hidden'); clearTimeout(toast.timer); toast.timer = setTimeout(() => $('toast').classList.add('hidden'), 3500); }
   function normalize(s) { return String(s || '').trim().replace(/^@/, '').toLocaleLowerCase(); }
   function unique(list) { const seen = new Set(); return list.filter(x => {const k = normalize(x.username); if (!k || seen.has(k)) return false; seen.add(k); return true;}); }
+  function looksUnavailable(account) {
+    const username = normalize(account?.username);
+    return /^__deleted__/.test(username) || /^deleted(?:[_.-]|$)/.test(username) || /^(instagram[ _]?user|instagrammer|account[ _]?deleted)$/.test(username);
+  }
+  function timestampOf(account) {
+    const value = Number(account?.timestamp) || 0;
+    return value > 1000000000000 ? Math.floor(value / 1000) : value;
+  }
+  function formatDate(account) {
+    const timestamp = timestampOf(account);
+    if (!timestamp) return 'Date unavailable';
+    return new Intl.DateTimeFormat(undefined, {year:'numeric', month:'short', day:'numeric'}).format(new Date(timestamp * 1000));
+  }
   function parseInstagram(json, kind) {
     let entries = [];
     if (Array.isArray(json)) entries = json;
@@ -195,7 +211,8 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
         const followerFiles = got.filter(kind => kind === 'followers').length;
         const followingFiles = got.filter(kind => kind === 'following').length;
         const fileSummary = [followerFiles && `${followerFiles} follower file${followerFiles === 1 ? '' : 's'}`, followingFiles && `${followingFiles} following file${followingFiles === 1 ? '' : 's'}`].filter(Boolean).join(' and ');
-        $('fileStatus').textContent = `Added ${fileSummary}: ${state.followers.length.toLocaleString()} followers, ${state.following.length.toLocaleString()} following. Export counts are a snapshot and may differ from Instagram today.`;
+        const unavailableSummary = state.unavailable.length ? ` ${state.unavailable.length.toLocaleString()} unavailable-looking account${state.unavailable.length === 1 ? '' : 's'} separated from the results.` : '';
+        $('fileStatus').textContent = `Added ${fileSummary}: ${state.followers.length.toLocaleString()} followers, ${state.following.length.toLocaleString()} following.${unavailableSummary} Export counts are a snapshot and may differ from Instagram today.`;
         toast('Imported successfully. Lists compared locally.');
       }
       updateCounts(); render();
@@ -204,9 +221,11 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
   function compare() {
     const followers = new Set(state.followers.map(x => normalize(x.username)));
     const following = new Set(state.following.map(x => normalize(x.username)));
-    state.notBack = state.following.filter(x => !followers.has(normalize(x.username)));
-    state.notFollowing = state.followers.filter(x => !following.has(normalize(x.username)));
-    state.mutual = state.following.filter(x => followers.has(normalize(x.username)));
+    state.unavailable = unique([...state.following, ...state.followers].filter(looksUnavailable));
+    const unavailable = new Set(state.unavailable.map(x => normalize(x.username)));
+    state.notBack = state.following.filter(x => !unavailable.has(normalize(x.username)) && !followers.has(normalize(x.username)));
+    state.notFollowing = state.followers.filter(x => !unavailable.has(normalize(x.username)) && !following.has(normalize(x.username)));
+    state.mutual = state.following.filter(x => !unavailable.has(normalize(x.username)) && followers.has(normalize(x.username)));
   }
   function updateCounts() {
     $('followingCount').textContent = state.loaded ? state.following.length.toLocaleString() : '';
@@ -216,11 +235,13 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
     $('navNotBack').textContent = state.loaded ? state.notBack.length.toLocaleString() : '';
     $('navNotFollowing').textContent = state.loaded ? state.notFollowing.length.toLocaleString() : '';
     $('navMutual').textContent = state.loaded ? state.mutual.length.toLocaleString() : '';
+    $('navUnavailable').textContent = state.loaded && state.unavailable.length ? state.unavailable.length.toLocaleString() : '';
   }
   function viewList() {
     if (state.view === 'notback' || state.view === 'dashboard') return state.notBack;
     if (state.view === 'notfollowing') return state.notFollowing;
     if (state.view === 'mutual') return state.mutual;
+    if (state.view === 'unavailable') return state.unavailable;
     if (state.view === 'followers') return state.followers;
     return state.following;
   }
@@ -231,7 +252,22 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
     document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('active', b.dataset.view === state.view));
     const q = normalize($('search').value);
     let list = viewList().filter(x => normalize(x.username).includes(q));
-    list = [...list].sort((a,b) => normalize(a.username).localeCompare(normalize(b.username)) * ($('sort').value === 'za' ? -1 : 1));
+    const timeFilter = $('timeFilter').value;
+    const now = Math.floor(Date.now() / 1000);
+    if (timeFilter === 'unknown') list = list.filter(x => !timestampOf(x));
+    else if (timeFilter !== 'all') {
+      const cutoff = now - Number(timeFilter) * 86400;
+      list = list.filter(x => timestampOf(x) >= cutoff);
+    }
+    const sort = $('sort').value;
+    list = [...list].sort((a,b) => {
+      if (sort === 'az' || sort === 'za') return normalize(a.username).localeCompare(normalize(b.username)) * (sort === 'za' ? -1 : 1);
+      const aTime = timestampOf(a), bTime = timestampOf(b);
+      if (!aTime && !bTime) return normalize(a.username).localeCompare(normalize(b.username));
+      if (!aTime) return 1;
+      if (!bTime) return -1;
+      return sort === 'oldest' ? aTime - bTime : bTime - aTime;
+    });
     state.current = list;
     const totalPages = Math.max(1, Math.ceil(list.length / state.pageSize));
     state.page = Math.min(state.page, totalPages);
@@ -244,24 +280,25 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
       $('tableArea').innerHTML = '<div class="empty"><strong>No accounts found</strong>' + (q ? 'Try a different search.' : 'This list is empty for the data you imported.') + '</div>';
       return;
     }
-    const label = state.view === 'notback' || state.view === 'dashboard' ? '<span class="pill red">Not mutual</span>' : state.view === 'mutual' ? '<span class="pill green">Mutual</span>' : '';
-    $('tableArea').innerHTML = `<div class="tablewrap"><table><thead><tr><th>Username</th><th>Profile link</th><th>Status</th></tr></thead><tbody>${shown.map(x => `<tr><td class="username">@${esc(x.username)}</td><td>${x.href ? `<a href="${esc(x.href)}" target="_blank" rel="noopener noreferrer" style="color:#8db2ff">Open profile ↗</a>` : '<span class="muted">No link</span>'}</td><td>${label || '<span class="pill blue">Imported</span>'}</td></tr>`).join('')}</tbody></table></div><div class="pagination"><span>Showing ${list.length ? (state.page-1)*state.pageSize+1 : 0} to ${Math.min(state.page*state.pageSize,list.length)} of ${list.length.toLocaleString()}</span><div class="pages"><button ${state.page===1?'disabled':''} id="prevPage">‹</button><button class="active">${state.page}</button><button ${state.page>=totalPages?'disabled':''} id="nextPage">›</button></div></div>`;
+    const label = state.view === 'notback' || state.view === 'dashboard' ? '<span class="pill red">Not mutual</span>' : state.view === 'mutual' ? '<span class="pill green">Mutual</span>' : state.view === 'unavailable' ? '<span class="pill unavailable">Unavailable</span>' : '';
+    const dateHeading = state.view === 'followers' || state.view === 'notfollowing' ? 'Followed you' : state.view === 'unavailable' ? 'Export date' : 'You followed';
+    $('tableArea').innerHTML = `<div class="tablewrap"><table><thead><tr><th>Username</th><th>${dateHeading}</th><th>Profile</th><th>Status</th></tr></thead><tbody>${shown.map(x => `<tr><td class="username">@${esc(x.username)}</td><td class="account-date">${esc(formatDate(x))}</td><td>${x.href ? `<a href="${esc(x.href)}" target="_blank" rel="noopener noreferrer" style="color:#8db2ff">Open profile</a>` : '<span class="muted">No link</span>'}</td><td>${label || '<span class="pill blue">Imported</span>'}</td></tr>`).join('')}</tbody></table></div><div class="pagination"><span>Showing ${list.length ? (state.page-1)*state.pageSize+1 : 0} to ${Math.min(state.page*state.pageSize,list.length)} of ${list.length.toLocaleString()}</span><div class="pages"><button ${state.page===1?'disabled':''} id="prevPage">‹</button><button class="active">${state.page}</button><button ${state.page>=totalPages?'disabled':''} id="nextPage">›</button></div></div>`;
     $('prevPage')?.addEventListener('click', () => {state.page--; render();});
     $('nextPage')?.addEventListener('click', () => {state.page++; render();});
   }
   function exportCSV() {
     if (!state.loaded) { toast('Import both lists before exporting.'); return; }
-    const rows = [['username','profile_url','list']];
+    const rows = [['username','profile_url','date','timestamp','list']];
     const label = state.view === 'notback' || state.view === 'dashboard' ? 'does_not_follow_back' : state.view;
-    state.current.forEach(x => rows.push([x.username, x.href, label]));
+    state.current.forEach(x => rows.push([x.username, x.href, formatDate(x), timestampOf(x), label]));
     const csv = rows.map(row => row.map(v => '"' + String(v ?? '').replace(/"/g,'""') + '"').join(',')).join('\r\n');
     const url = URL.createObjectURL(new Blob([csv], {type:'text/csv;charset=utf-8;'}));
-    const a = document.createElement('a'); a.href = url; a.download = 'followback-' + label + '.csv'; a.click(); URL.revokeObjectURL(url);
+    const a = document.createElement('a'); a.href = url; a.download = 'wfub-' + label + '.csv'; a.click(); URL.revokeObjectURL(url);
     toast('CSV exported to your device.');
   }
   function clearData() {
-    state.followers=[]; state.following=[]; state.notBack=[]; state.notFollowing=[]; state.mutual=[]; state.loaded=false; state.page=1; state.view='dashboard';
-    $('search').value=''; $('fileInput').value=''; $('fileStatus').textContent='No files selected.'; $('importNotice').classList.remove('hidden'); $('statusText').textContent='Waiting for data import';
+    state.followers=[]; state.following=[]; state.notBack=[]; state.notFollowing=[]; state.mutual=[]; state.unavailable=[]; state.loaded=false; state.page=1; state.view='dashboard';
+    $('search').value=''; $('sort').value='newest'; $('timeFilter').value='all'; $('fileInput').value=''; $('fileStatus').textContent='No files selected.'; $('importNotice').classList.remove('hidden'); $('statusText').textContent='Waiting for data import';
     updateCounts(); render(); toast('Imported data cleared from memory.');
   }
   $('openImport').addEventListener('click', () => $('fileInput').click());
@@ -272,6 +309,7 @@ button{border:1px solid #444a50;background:#22262a;border-radius:4px;padding:9px
   $('clearBtn').addEventListener('click', () => { if (!state.loaded || confirm('Clear the imported follower and following lists from this page?')) clearData(); });
   $('search').addEventListener('input', () => {state.page=1; render();});
   $('sort').addEventListener('change', () => {state.page=1; render();});
+  $('timeFilter').addEventListener('change', () => {state.page=1; render();});
   document.querySelectorAll('.nav button').forEach(b => b.addEventListener('click', () => {state.view=b.dataset.view;state.page=1;render();}));
   updateCounts(); render();
 })();
